@@ -8,7 +8,7 @@ import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
 import MediaAbout from '@/components/sections/about/MediaAbout';
-import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
@@ -29,133 +29,46 @@ export default function LandingPage() {
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
-      <NavbarStyleApple
-      navItems={[
-        {
-          name: "About",
-          id: "about",
-        },
-        {
-          name: "Works",
-          id: "works",
-        },
-        {
-          name: "Testimonials",
-          id: "testimonials",
-        },
-        {
-          name: "Contact",
-          id: "contact",
-        },
-      ]}
+      <NavbarLayoutFloatingOverlay
       brandName="PortfolioPro"
+      navItems={[
+        { name: "About", id: "about" },
+        { name: "Works", id: "works" },
+        { name: "Testimonials", id: "testimonials" },
+        { name: "Contact", id: "contact" },
+      ]}
+      button={{
+        text: "Login / Signup",        onClick: () => console.log("Login/Signup clicked")
+      }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroSplitDoubleCarousel
-      background={{
-        variant: "gradient-bars",
-      }}
-      title="Showcasing Visionary Excellence"
-      description="We partner with industry-defining companies to execute iconic projects that push the boundaries of what is possible."
+      background={{ variant: "gradient-bars" }}
+      title="Showcasing Famous Works & Companies"
+      description="A premier platform dedicated to discovering, evaluating, and connecting with industry-leading companies and their most celebrated projects."
       leftCarouselItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-architecture-white-building-with-gardens_23-2152006109.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/apartment-diy-decoration-furnishing-interior_53876-120878.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118999.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/businessman-walking-with-colleague-outside-office-building_107420-74361.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/worker-creative-office-uses-cad-software-design-house-interior_482257-125210.jpg",
-        },
+        { imageSrc: "http://img.b2bpic.net/free-photo/futuristic-architecture-white-building-with-gardens_23-2152006109.jpg" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/apartment-diy-decoration-furnishing-interior_53876-120878.jpg" }
       ]}
       rightCarouselItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/view-modern-futuristic-work-space-with-furniture_23-2151797641.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/white-sports-equipment_23-2151920908.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/bird-s-eye-view-shanghai_1127-3985.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-architecture-building-with-geometric-facade-clean-lines-clear-sky_41433-196.jpg",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/illustrators-tools-arrangement-still-life_23-2150163117.jpg",
-        },
+        { imageSrc: "http://img.b2bpic.net/free-photo/view-modern-futuristic-work-space-with-furniture_23-2151797641.jpg" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/white-sports-equipment_23-2151920908.jpg" }
       ]}
       buttons={[
-        {
-          text: "View Projects",
-          href: "#works",
-        },
-        {
-          text: "Contact Us",
-          href: "#contact",
-        },
-      ]}
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/business-woman-with-crossed-arms-smiling_23-2148095677.jpg",
-          alt: "Business woman with crossed arms smiling",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/serious-beautiful-middle-aged-business-woman_1262-3072.jpg",
-          alt: "Serious Beautiful Middle-aged Business Woman",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/smiling-beautiful-middle-aged-business-woman_1262-3085.jpg",
-          alt: "Smiling Beautiful Middle-aged Business Woman",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/well-dressed-employee-outdoors_1098-2197.jpg",
-          alt: "Well-dressed employee outdoors",
-        },
-        {
-          src: "http://img.b2bpic.net/free-photo/portrait-businessman-smiling_23-2147985511.jpg",
-          alt: "Portrait of businessman smiling",
-        },
+        { text: "View Projects", href: "#works" },
+        { text: "Contact Us", href: "#contact" },
       ]}
       avatarText="Trusted by 500+ global partners"
-      marqueeItems={[
-        {
-          type: "text",
-          text: "Innovation",
-        },
-        {
-          type: "text",
-          text: "Design",
-        },
-        {
-          type: "text",
-          text: "Architecture",
-        },
-        {
-          type: "text",
-          text: "Strategy",
-        },
-        {
-          type: "text",
-          text: "Growth",
-        },
-      ]}
     />
   </div>
 
   <div id="about" data-section="about">
       <MediaAbout
       useInvertedBackground={true}
-      title="Our Approach"
-      description="With over 20 years of experience, we specialize in translating complex business challenges into aesthetic and functional masterpieces."
+      title="Curated Excellence"
+      description="We aggregate the world's most innovative companies and iconic works, providing a bridge between high-quality craftsmanship and those seeking excellence."
       imageSrc="http://img.b2bpic.net/free-photo/co-workers-having-relaxing-time_1098-836.jpg"
     />
   </div>
@@ -167,24 +80,12 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       features={[
-        {
-          title: "Corporate Identity",
-          description: "Defining the visual and functional soul of global brands.",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-modern-skyscrapers-office-buildings_23-2148836775.jpg",
-        },
-        {
-          title: "Architectural Design",
-          description: "Constructing landmarks that define modern cityscapes.",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-sofa_74190-6516.jpg",
-        },
-        {
-          title: "Strategic Consulting",
-          description: "Optimizing growth pathways for high-impact companies.",
-          imageSrc: "http://img.b2bpic.net/free-photo/architectural-blueprints_1359-438.jpg",
-        },
+        { title: "Industry Database", description: "Detailed profiles of global industry leaders.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-modern-skyscrapers-office-buildings_23-2148836775.jpg" },
+        { title: "Project Portfolio", description: "High-resolution insights into famous works.", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-luxury-sofa_74190-6516.jpg" },
+        { title: "Smart Discovery", description: "AI-powered search for finding partners.", imageSrc: "http://img.b2bpic.net/free-photo/architectural-blueprints_1359-438.jpg" },
       ]}
-      title="Core Services"
-      description="Our expertise spans across diverse sectors, ensuring every partnership results in measurable impact."
+      title="Our Features"
+      description="Everything you need to navigate the ecosystem of modern corporate achievement."
     />
   </div>
 
@@ -195,63 +96,11 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       products={[
-        {
-          id: "p1",
-          brand: "Global Tech",
-          name: "Cloud Infrastructure",
-          price: "High Impact",
-          rating: 5,
-          reviewCount: "500+",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-building-architecture-design_23-2148252762.jpg",
-        },
-        {
-          id: "p2",
-          brand: "Design Co.",
-          name: "Retail Space",
-          price: "Renovation",
-          rating: 5,
-          reviewCount: "300+",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-fashion-designer-s-office_23-2150543698.jpg",
-        },
-        {
-          id: "p3",
-          brand: "Auto Group",
-          name: "Manufacturing Hub",
-          price: "Scaling",
-          rating: 5,
-          reviewCount: "200+",
-          imageSrc: "http://img.b2bpic.net/free-photo/luxurious-dining-room-with-garden-view_23-2152008199.jpg",
-        },
-        {
-          id: "p4",
-          brand: "Fashion House",
-          name: "Brand Relaunch",
-          price: "Creative",
-          rating: 5,
-          reviewCount: "400+",
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-school-classroom-future-students_23-2150906110.jpg",
-        },
-        {
-          id: "p5",
-          brand: "Urban City",
-          name: "Public Park",
-          price: "Sustainability",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "http://img.b2bpic.net/free-photo/architectural-blueprints_1359-437.jpg",
-        },
-        {
-          id: "p6",
-          brand: "Green Tech",
-          name: "Renewable Campus",
-          price: "Engineering",
-          rating: 5,
-          reviewCount: "600+",
-          imageSrc: "http://img.b2bpic.net/free-photo/vertical-view-himalayan-footbridge-crossing-drac-near-lake-monteynard_268835-3840.jpg",
-        },
+        { id: "p1", brand: "Visionary Corp", name: "Cloud Infrastructure", price: "Famous", rating: 5, reviewCount: "500+", imageSrc: "http://img.b2bpic.net/free-photo/modern-building-architecture-design_23-2148252762.jpg" },
+        { id: "p2", brand: "Design Labs", name: "Creative Hub", price: "Iconic", rating: 5, reviewCount: "300+", imageSrc: "http://img.b2bpic.net/free-photo/still-life-fashion-designer-s-office_23-2150543698.jpg" },
       ]}
-      title="Featured Projects"
-      description="A curated selection of our most successful engagements with industry leaders."
+      title="Featured Works"
+      description="A handpicked collection of works and company success stories that redefine standards."
     />
   </div>
 
@@ -259,17 +108,9 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={[
-        "Innovate Corp",
-        "Design Lab",
-        "Urban Solutions",
-        "Green Future",
-        "Tech Pioneers",
-        "Global Reach",
-        "Creative Minds",
-      ]}
-      title="Trusted by Leaders"
-      description="We are proud to work alongside some of the world's most innovative organizations."
+      names={["Innovate Corp", "Design Lab", "Urban Solutions", "Green Future", "Tech Pioneers"]}
+      title="Recognized By"
+      description="The world's leading organizations rely on our data to find their next strategic partner."
     />
   </div>
 
@@ -279,50 +120,11 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       testimonials={[
-        {
-          id: "t1",
-          name: "Alice Wong",
-          handle: "@awong",
-          testimonial: "Their work fundamentally changed our trajectory.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-positive-businesswoman_1098-3531.jpg",
-        },
-        {
-          id: "t2",
-          name: "Bob Smith",
-          handle: "@bsmith",
-          testimonial: "Professional, efficient, and vision-driven.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-bearded-black-man-wool-suit_613910-15972.jpg",
-        },
-        {
-          id: "t3",
-          name: "Charlie Day",
-          handle: "@cday",
-          testimonial: "The best creative partners we've had.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-professional_1098-12931.jpg",
-        },
-        {
-          id: "t4",
-          name: "Dana Lee",
-          handle: "@dlee",
-          testimonial: "Exceeded all expectations on every project.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-volunters-working-together_23-2149196103.jpg",
-        },
-        {
-          id: "t5",
-          name: "Eli Stone",
-          handle: "@estone",
-          testimonial: "An incredible eye for complex details.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-developing-photos_23-2149893918.jpg",
-        },
+        { id: "t1", name: "Alice Wong", handle: "@awong", testimonial: "The insights provided into companies are unparalleled.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-positive-businesswoman_1098-3531.jpg" },
       ]}
       showRating={true}
-      title="Client Stories"
-      description="Hear directly from the partners and companies we serve."
+      title="Community Voices"
+      description="What industry leaders say about our database."
     />
   </div>
 
@@ -331,25 +133,12 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "q1",
-          title: "How do we start?",
-          content: "Reach out through our contact form and we'll schedule a discovery call.",
-        },
-        {
-          id: "q2",
-          title: "What is the timeline?",
-          content: "Every project is different, but we typically outline clear milestones.",
-        },
-        {
-          id: "q3",
-          title: "Do you offer remote?",
-          content: "Yes, we work with global partners seamlessly through digital channels.",
-        },
+        { id: "q1", title: "Can I list a company?", content: "Yes, contact us to submit your company profile." },
+        { id: "q2", title: "How do I search?", content: "Use our filters to sort by industry and impact." },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/executives-looking-new-strategy_1098-1869.jpg"
       title="Common Questions"
-      description="Learn more about our collaborative process and engagement models."
+      description="Everything you need to know about our platform."
       faqsAnimation="slide-up"
     />
   </div>
@@ -357,12 +146,10 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplit
       useInvertedBackground={true}
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       tag="Get In Touch"
-      title="Ready to Partner?"
-      description="Let's build something significant together."
+      title="Ready to Showcase?"
+      description="List your company or contact us for partnership inquiries."
       imageSrc="http://img.b2bpic.net/free-photo/black-cubes-background-abstract_1123-401.jpg"
       mediaAnimation="slide-up"
     />
@@ -372,34 +159,7 @@ export default function LandingPage() {
       <FooterMedia
       imageSrc="http://img.b2bpic.net/free-photo/top-view-colorful-paper-shapes_23-2148428593.jpg"
       logoText="PortfolioPro"
-      columns={[
-        {
-          title: "Company",
-          items: [
-            {
-              label: "About",
-              href: "#about",
-            },
-            {
-              label: "Works",
-              href: "#works",
-            },
-          ],
-        },
-        {
-          title: "Legal",
-          items: [
-            {
-              label: "Privacy",
-              href: "#",
-            },
-            {
-              label: "Terms",
-              href: "#",
-            },
-          ],
-        },
-      ]}
+      columns={[]}
     />
   </div>
       </ReactLenis>
