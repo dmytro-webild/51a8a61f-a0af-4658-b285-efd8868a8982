@@ -38,7 +38,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       button={{
-        text: "Login / Signup",        onClick: () => console.log("Login/Signup clicked")
+        text: "Login / Signup",        onClick: () => (window.location.href = "/login")
       }}
     />
   </div>
@@ -160,6 +160,7 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/top-view-colorful-paper-shapes_23-2148428593.jpg"
       logoText="PortfolioPro"
       columns={[]}
+      onPrivacyClick={() => (window.location.href = "/privacy")}
     />
   </div>
       </ReactLenis>
